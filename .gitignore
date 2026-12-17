@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+backend/.env
+backend/data/
+backend/__pycache__/
+backend/**/*.py[cod]
+backend/.venv/
+frontend/node_modules/
+frontend/dist/
+*.sqlite3
+*.db
+.DS_Store
+work/
+outputs/
